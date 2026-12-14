@@ -1,0 +1,33 @@
+name: 报告问题 · Bug report
+description: 描述异常行为及复现过程。Describe what went wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 请遮住截图中的个人信息。安全漏洞请使用私密报告。Redact private details and report vulnerabilities privately.
+  - type: input
+    id: versions
+    attributes:
+      label: BarPup、macOS 版本和芯片 · Versions and chip
+      placeholder: BarPup 1.0.0, macOS 15.7, Apple M2
+    validations:
+      required: true
+  - type: textarea
+    id: displays
+    attributes:
+      label: 屏幕和权限 · Displays and permissions
+      description: 屏幕数量、主屏或副屏、菜单栏自动隐藏、屏幕录制权限。Include display setup, auto-hide and Screen Recording status.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤 · Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果 · Expected and actual behavior
+    validations:
+      required: true
